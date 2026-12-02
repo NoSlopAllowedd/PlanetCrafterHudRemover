@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>HudRemover</AssemblyName>
+    <RootNamespace>HudRemover</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- BepInEx dependencies -->
+    <PackageReference Include="BepInEx.Core" Version="5.4.21" />
+    
+    <!-- Unity engine API -->
+    <PackageReference Include="UnityEngine.Modules" Version="2021.3.27" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(MSBuildProjectDirectory)/bin/Debug/netstandard2.1/UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>$(MSBuildProjectDirectory)/bin/Debug/netstandard2.1/Unity.InputSystem.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

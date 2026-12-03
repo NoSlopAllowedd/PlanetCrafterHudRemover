@@ -5,7 +5,7 @@ Made with OLED monitors in mind, thats why i made this mod.
 
 ## Installation
 
-1. Install [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) for Planet Crafter.
+1. Install [BepInEx](https://github.com/BepInEx/BepInEx/releases) for Planet Crafter.
 2. Copy `HudRemover.dll` into the game's `BepInEx/plugins/` folder.
 3. To edit the mod's settings in game, install the [UI Mod Config Menu](https://github.com/akarnokd/ThePlanetCrafterMods#ui-mod-config-menu).
 

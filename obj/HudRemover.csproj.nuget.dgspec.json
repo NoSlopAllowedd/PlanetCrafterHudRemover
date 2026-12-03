@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/pim/Github/Planet Crafter Mods/Hud Remover/PlanetCrafterHudRemover/HudRemover.csproj": {}
+  },
+  "projects": {
+    "/home/pim/Github/Planet Crafter Mods/Hud Remover/PlanetCrafterHudRemover/HudRemover.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/pim/Github/Planet Crafter Mods/Hud Remover/PlanetCrafterHudRemover/HudRemover.csproj",
+        "projectName": "HudRemover",
+        "projectPath": "/home/pim/Github/Planet Crafter Mods/Hud Remover/PlanetCrafterHudRemover/HudRemover.csproj",
+        "packagesPath": "/home/pim/.nuget/packages/",
+        "outputPath": "/home/pim/Github/Planet Crafter Mods/Hud Remover/PlanetCrafterHudRemover/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/pim/Github/Planet Crafter Mods/Hud Remover/PlanetCrafterHudRemover/NuGet.Config",
+          "/home/pim/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "/var/home/linuxbrew/.linuxbrew/Cellar/dotnet/11.0.100/libexec/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://nuget.bepinex.dev/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "framework": "netstandard2.1",
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "framework": "netstandard2.1",
+          "targetAlias": "netstandard2.1",
+          "dependencies": {
+            "BepInEx.Core": {
+              "target": "Package",
+              "version": "[5.4.21, )"
+            },
+            "UnityEngine.Modules": {
+              "target": "Package",
+              "version": "[2021.3.27, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "NETStandard.Library.Ref",
+              "version": "[2.1.0, 2.1.0]"
+            }
+          ],
+          "frameworkReferences": {
+            "NETStandard.Library": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/var/home/linuxbrew/.linuxbrew/Cellar/dotnet/11.0.100/libexec/sdk/11.0.100/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -17,8 +17,6 @@ namespace HudRemover
         private ConfigEntry<bool> _showCompass = null!;
         private ConfigEntry<bool> _showToxins = null!;
         private ConfigEntry<bool> _showHealth = null!;
-        private ConfigEntry<bool> _showStamina = null!;
-        private ConfigEntry<bool> _showTemperature = null!;
         private ConfigEntry<bool> _showOxygen = null!;
         private ConfigEntry<bool> _showWater = null!;
         private ConfigEntry<bool> _showFood = null!;
@@ -79,8 +77,6 @@ namespace HudRemover
             Compass,
             Toxins,
             Health,
-            Stamina,
-            Temperature,
             TerraformationIndex,
             Inventory,
             Menu,
@@ -103,8 +99,6 @@ namespace HudRemover
             _showCompass = Config.Bind("HUD", "Show Compass", false, "Show the compass.");
             _showToxins = Config.Bind("HUD", "Show Toxins", true, "Show the toxins indicator.");
             _showHealth = Config.Bind("HUD", "Show Health", false, "Show the health indicator.");
-            _showStamina = Config.Bind("HUD", "Show Stamina", false, "Show the stamina indicator.");
-            _showTemperature = Config.Bind("HUD", "Show Temperature", true, "Show the temperature indicator.");
             _showOxygen = Config.Bind("Survival Meters", "Show Oxygen When Low", true, "Show the oxygen meter only when its level is at or below the low threshold.");
             _showWater = Config.Bind("Survival Meters", "Show Water When Low", true, "Show the water/thirst meter only when its level is at or below the low threshold.");
             _showFood = Config.Bind("Survival Meters", "Show Food When Low", true, "Show the food/hunger meter only when its level is at or below the low threshold.");

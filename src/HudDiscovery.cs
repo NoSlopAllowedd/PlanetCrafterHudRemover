@@ -29,6 +29,9 @@ namespace HudRemover
                 if (component.GetType().Name.IndexOf("InventoryDisplayer", StringComparison.OrdinalIgnoreCase) >= 0)
                     AddInventoryRoot(component.transform);
 
+                if (component.GetType().Name.IndexOf("Compass", StringComparison.OrdinalIgnoreCase) >= 0)
+                    AddHudRoot(component.transform);
+
                 if (!component.gameObject.activeInHierarchy)
                     continue;
 
@@ -318,10 +321,6 @@ namespace HudRemover
                     return _showToxins.Value;
                 case HudCategory.Health:
                     return _showHealth.Value;
-                case HudCategory.Stamina:
-                    return _showStamina.Value;
-                case HudCategory.Temperature:
-                    return _showTemperature.Value;
                 case HudCategory.TerraformationIndex:
                     return _showTerraformationIndex.Value;
                 case HudCategory.Inventory:
@@ -396,10 +395,6 @@ namespace HudRemover
                 return HudCategory.Toxins;
             if (identifier.Contains("health"))
                 return HudCategory.Health;
-            if (identifier.Contains("stamina"))
-                return HudCategory.Stamina;
-            if (identifier.Contains("temperature") || identifier.Contains("warmth"))
-                return HudCategory.Temperature;
             if (identifier.Contains("terraform") || identifier.Contains("terra index"))
                 return HudCategory.TerraformationIndex;
             return HudCategory.Other;
@@ -476,8 +471,6 @@ namespace HudRemover
                    name.IndexOf("toxin", StringComparison.OrdinalIgnoreCase) >= 0 ||
                    name.IndexOf("toxic", StringComparison.OrdinalIgnoreCase) >= 0 ||
                    name.IndexOf("health", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                   name.IndexOf("stamina", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                   name.IndexOf("temperature", StringComparison.OrdinalIgnoreCase) >= 0 ||
                    name.IndexOf("terraform", StringComparison.OrdinalIgnoreCase) >= 0 ||
                    name.IndexOf("options", StringComparison.OrdinalIgnoreCase) >= 0 ||
                    name.IndexOf("settings", StringComparison.OrdinalIgnoreCase) >= 0 ||

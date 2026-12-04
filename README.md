@@ -19,7 +19,7 @@ Made with OLED monitors in mind, thats why i made this mod.
 
 ## Build from source
 
-To build from source, obtain `UnityEngine.UI.dll` and `Unity.InputSystem.dll` from your local Planet Crafter installation and place them at:
+To build from source, obtain `UnityEngine.UI.dll` and `Unity.InputSystem.dll` from your local `The Planet Crafter/Planet Crafter_Data/Managed/` installation and place them at:
 
 - `bin/Debug/netstandard2.1/UnityEngine.UI.dll`
 - `bin/Debug/netstandard2.1/Unity.InputSystem.dll`
